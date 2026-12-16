@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  For more information on how to configure your ASP.NET application, please visit
+  https://go.microsoft.com/fwlink/?LinkId=301880
+  -->
+<configuration>
+	<configSections>
+		<!-- For more information on Entity Framework configuration, visit http://go.microsoft.com/fwlink/?LinkID=237468 -->
+		<section name="entityFramework"
+			type="System.Data.Entity.Internal.ConfigFile.EntityFrameworkSection, EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+			requirePermission="false"/>
+	</configSections>
+	<connectionStrings>
+
+		<!--<add name="Phpconnectionstring" connectionString="Data Source=192.99.32.20;Initial Catalog=cagoldcity_denom_info;User Id=cagoldcity_admin_quaid;password=CA@Quaid@Gold" />-->
+		<!--<add name="Phpconnectionstring" connectionString="server=192.99.32.20;User Id=cagoldcity_admin_quaid;password=CA@Quaid@Gold;Initial Catalog=cagoldcity_denom_info" providerName="MySql.Data.MySqlClient" />-->
+		<!--<add name="ConString" connectionString="Data Source=192.99.32.20;Initial Cataiptlog=cagoldcity_denom_info;User Id=cagoldcity_admin_quaid;password=CA@Quaid@Gold;Connection Timeout=240" />-->
+
+		<add name="DefaultConnection"
+			connectionString=" Data Source=WIN-0G8JDJ8UCCD\SQL2008;Initial Catalog=The_Lake_Walk_Isd;Integrated Security=False;User ID=sa;Password=536321@yy"
+			providerName="System.Data.SqlClient"/>
+		<add name="Model"
+			connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=WIN-0G8JDJ8UCCD\SQL2008;initial catalog=The_Lake_Walk_Isd;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities"
+			connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=WIN-0G8JDJ8UCCD\SQL2008;initial catalog=The_Lake_Walk_Isd;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+
+		<!--<add name="DefaultConnection" connectionString=" Data Source=DESKTOP-DP7959I\sql2008;Initial Catalog=20230803KBZ;Integrated Security=False;User ID=sa;Password=536321@yy" providerName="System.Data.SqlClient" />
+		<add name="Model" connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=DESKTOP-DP7959I\sql2008;initial catalog=20230803KBZ;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=DESKTOP-DP7959I\sql2008;initial catalog=20230803KBZ;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+
+		<!--<add name="DefaultConnection"
+			connectionString=" Data Source=10.0.0.142\sql2008;Initial Catalog=omega_villas;Integrated Security=False;User ID=sa;Password=536321@yy"
+			providerName="System.Data.SqlClient"/>
+		<add name="Model"
+			connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.142\sql2008;initial catalog=omega_villas;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities"
+			connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.142\sql2008;initial catalog=omega_villas;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>-->
+		
+		<!--<add name="DefaultConnection"
+				connectionString=" Data Source=10.0.0.136\sql2008;Initial Catalog=omega_villas_latest;Integrated Security=False;User ID=sa;Password=536321@yy"
+				providerName="System.Data.SqlClient"/>
+		<add name="Model"
+				  connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.136\sql2008;initial catalog=omega_villas_latest;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+				  providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=DESKTOP-DP7959I\sql2008;initial catalog=pd_palm_city08;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />
+				  -->
+
+		<!--<add name="DefaultConnection"
+				connectionString=" Data Source=10.0.0.103\sql2;initial catalog=Omega_FSD;Integrated Security=False;User ID=sa;Password=536321@yy"
+				providerName="System.Data.SqlClient"/>
+		<add name="Model"
+				  connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.103\sql2;initial catalog=Omega_FSD;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+				  providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.103\sql2;initial catalog=Omega_FSD;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+
+		<!--<add name="DefaultConnection" connectionString=" Data Source=10.0.0.107\sql2008;Initial Catalog=khayaban_e_zafar;Integrated Security=False;User ID=sa;Password=536321@yy" providerName="System.Data.SqlClient" />
+		<add name="Model" connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.107\sql2008;initial catalog=khayaban_e_zafar;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.107\sql2008;initial catalog=khayaban_e_zafar;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+
+		<!--<add name="DefaultConnection" connectionString=" Data Source=10.0.0.156\sql2k08;Initial Catalog=khayaban_e_zafar;Integrated Security=False;User ID=sa;Password=536321@yy" providerName="System.Data.SqlClient" />
+		<add name="Model" connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.156\sql2k08;initial catalog=khayaban_e_zafar;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.156\sql2k08;initial catalog=khayaban_e_zafar;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+		
+		<!--<add name="DefaultConnection" connectionString=" Data Source=10.0.0.194\sql2k8;Initial Catalog=khayaban_e_zafar;Integrated Security=False;User ID=sa;Password=536321@yy" providerName="System.Data.SqlClient" />
+		<add name="Model" connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.194\sql2k8;initial catalog=khayaban_e_zafar;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.194\sql2k8;initial catalog=khayaban_e_zafar;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+
+		<!--<add name="DefaultConnection"
+			connectionString=" Data Source=10.0.0.123\SQL2008;Initial Catalog=she_developers;Integrated Security=False;User ID=sa;Password=111"
+			providerName="System.Data.SqlClient"/>
+		<add name="Model"
+			connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.123\sql2008;initial catalog=she_developers;integrated security=False;user id=sa;Password=111;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.123\sql2008;initial catalog=she_developers;user id=sa;password=111;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+		
+		<!--<add name="DefaultConnection"
+			connectionString=" Data Source=10.0.0.102\SQL2008;Initial Catalog=Avalon_EnclaveDB;Integrated Security=False;User ID=sa;Password=536321@yy"
+			providerName="System.Data.SqlClient"/>
+		<add name="Model"
+			connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.102\sql2008;initial catalog=Avalon_EnclaveDB;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.102\sql2008;initial catalog=Avalon_EnclaveDB;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+		
+		<!--<add name="DefaultConnection"
+			connectionString=" Data Source=10.0.0.142\sql2008;Initial Catalog=omega_villas;Integrated Security=False;User ID=sa;Password=536321@yy"
+			providerName="System.Data.SqlClient"/>
+		<add name="Model"
+			connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.142\sql2008;initial catalog=omega_villas;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.142\sql2008;initial catalog=omega_villas;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+
+		<!--<add name="DefaultConnection"
+			connectionString=" Data Source=10.0.0.158\sql2008;Initial Catalog=khayaban_e_zafar;Integrated Security=False;User ID=sa;Password=536321@yy"
+			providerName="System.Data.SqlClient"/>
+		<add name="Model"
+			connectionString="metadata=res://*/Database_Model.Model.csdl|res://*/Database_Model.Model.ssdl|res://*/Database_Model.Model.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.158\sql2008;initial catalog=khayaban_e_zafar;integrated security=False;user id=sa;Password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;"
+			providerName="System.Data.EntityClient"/>
+		<add name="SHE_Developers_newEntities" connectionString="metadata=&quot;res://*/DataBase DBMS.Model1.csdl|res://*/DataBase DBMS.Model1.ssdl|res://*/DataBase DBMS.Model1.msl&quot;;provider=System.Data.SqlClient;provider connection string=&quot;data source=10.0.0.158\sql2008;initial catalog=khayaban_e_zafar;user id=sa;password=536321@yy;MultipleActiveResultSets=True;App=EntityFramework&quot;" providerName="System.Data.EntityClient" />-->
+
+
+	</connectionStrings>
+	<appSettings>
+		<add key="webpages:Version" value="3.0.0.0"/>
+		<add key="webpages:Enabled" value="false"/>
+		<add key="ClientValidationEnabled" value="true"/>
+		<add key="UnobtrusiveJavaScriptEnabled" value="true"/>
+		<add key="MaxAccountLevel" value="3"/>
+		<add key="AccountFormat" value="0-00-000-0000"/>
+		<!--<add key="MaxAccountLevel" value="4" />
+        <add key="AccountFormat" value="0-00-000-0000-00000" />-->
+		<!--<add key="AccountFormat" value="00-00-000-0000-00000" />-->
+		<add key="aspnet:MaxJsonDeserializerMembers" value="150000000"/>
+		<add key="Biometric" value="\10.0.0.156\she\Thumb\SHERegistration"/>
+		<!--client picture-->
+		<add key="IsDesktop" value="No"/>
+		<add key="drive_Path" value="D:\SHE\Developers\docs\"/>
+		<add key="SecureSysAdmin" value="Yes"/>
+		<add key="AccountsDashboard" value="Yes"/>
+		<!--Script file path-->
+		<add key="Database_Script_Status" value="D:\Status"/>
+
+		<!--Company logo-->
+
+		<add key="drive_Path1" value="D:\SHE\Developers\default\"/>
+		<add key="DomainName" value="https://cagoldcity.com"/>
+
+		<add key="MainDashboard" value="Yes"/>
+		<add key="Encryption" value="No"/>
+		<add key="ImageShifting" value="D:\LMCCG\"/>
+		<add key="HaveRights" value="Y"/>
+
+
+		<!--Email Address-->
+
+		<add key="Email_Subject" value="Welcome To LUSH Tower"/>
+		<add key="Email_Body"
+			value="Dear MemberName   Thank you for your interest in Lush Towers Peshawar. We are here to assist you. You have been registered to our software with the following credentials; Username; ClientCNICNo. Password; PasswordClient You can login to our software through the following link; www.lush-towers.com/login Here all the records of your invoices, payments and other schedules will be kept. Happy stay with us. Feel free to contact us if you have any query. Best regards; Lush Towers Peshawar Sales Department www.lush-towers.com +92 300 0546611 +92 300 0546622 +92 300 0546633 "/>
+
+		<!--<add key="Email_Address" value="" />
+		<add key="Email_User" value="" />
+		<add key="Email_Password" value="" />
+		<add key="Email_Port" value="587" />
+		<add key="Email_Host" value="email-smtp.us-east-2.amazonaws.com" />-->
+
+
+	</appSettings>
+	<!--
+    For a description of web.config changes see http://go.microsoft.com/fwlink/?LinkId=235367.
+
+    The following attributes can be set on the <httpRuntime> tag.
+      <system.Web>
+        <httpRuntime targetFramework="4.5.2" />
+      </system.Web>
+  -->
+	<system.web>
+		<customErrors mode="Off"/>
+		<!--<authentication mode="None" />-->
+		<sessionState mode="InProc" timeout="1880"/>
+		<authentication mode="Forms">
+			<forms name="userLogin" loginUrl="~/Account/Login" timeout="1880" slidingExpiration="true"/>
+		</authentication>
+		<compilation targetFramework="4.8">
+			<assemblies>
+				<add assembly="netstandard, Version=2.0.0.0, Culture=neutral,              PublicKeyToken=cc7b13ffcd2ddd51"/>
+				<!--<add assembly="CrystalDecisions.Web, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692FBEA5521E1304" />-->
+				<!--<add assembly="log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=692FBEA5521E1304" />-->
+			</assemblies>
+		</compilation>
+		<httpRuntime targetFramework="4.5.2"/>
+		<httpHandlers>
+			<!--<add verb="*" path="Reserved.ReportViewerWebControl.axd" type = "Microsoft.Reporting.WebForms.HttpHandler, Microsoft.ReportViewer.WebForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />-->
+		</httpHandlers>
+	</system.web>
+	<system.webServer>
+		<modules>
+			<remove name="FormsAuthentication"/>
+		</modules>
+		<handlers>
+			<add name="ReportViewerWebControlHandler" preCondition="integratedMode" verb="*" path="Reserved.ReportViewerWebControl.axd"
+				type="Microsoft.Reporting.WebForms.HttpHandler, Microsoft.ReportViewer.WebForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"/>
+		</handlers>
+		<httpProtocol>
+			<customHeaders>
+				<add name="Access-Control-Allow-Origin" value="*"/>
+				<add name="Access-Control-Allow-Headers" value="Content-Type, Authorization"/>
+				<add name="Access-Control-Allow-Methods" value="GET, POST, PUT, DELETE, OPTIONS"/>
+			</customHeaders>
+		</httpProtocol>
+	</system.webServer>
+	<runtime>
+		<assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Owin.Security" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.0.0" newVersion="4.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Owin.Security.OAuth" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.0.0" newVersion="4.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Owin.Security.Cookies" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.0.0" newVersion="4.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Owin" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.0.0" newVersion="4.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Antlr3.Runtime" publicKeyToken="eb42632606e9261f"/>
+				<bindingRedirect oldVersion="0.0.0.0-3.5.0.2" newVersion="3.5.0.2"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Web.Optimization" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-1.1.0.0" newVersion="1.1.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="WebGrease" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-1.6.5135.21930" newVersion="1.6.5135.21930"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Newtonsoft.Json" publicKeyToken="30ad4fe6b2a6aeed"/>
+				<bindingRedirect oldVersion="0.0.0.0-13.0.0.0" newVersion="13.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Web.Helpers" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-3.0.0.0" newVersion="3.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Web.Mvc" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-5.2.7.0" newVersion="5.2.7.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Web.WebPages" publicKeyToken="31bf3856ad364e35"/>
+				<bindingRedirect oldVersion="0.0.0.0-3.0.0.0" newVersion="3.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Runtime.CompilerServices.Unsafe" publicKeyToken="b03f5f7f11d50a3a" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-6.0.0.0" newVersion="6.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Unity.Abstractions" publicKeyToken="489b6accfaf20ef0" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-5.11.1.0" newVersion="5.11.1.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Unity.Container" publicKeyToken="489b6accfaf20ef0" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-5.11.1.0" newVersion="5.11.1.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.AspNetCore.Http.Abstractions" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Net.Http.Headers" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.AspNetCore.Hosting.Abstractions" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Extensions.DependencyInjection.Abstractions" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Extensions.Configuration.Abstractions" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.AspNetCore.Http.Extensions" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Extensions.Options" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.AspNetCore.Http" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.2.0" newVersion="2.2.2.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Numerics.Vectors" publicKeyToken="b03f5f7f11d50a3a" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.1.3.0" newVersion="4.1.3.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Memory" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.1.2" newVersion="4.0.1.2"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Buffers" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.3.0" newVersion="4.0.3.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Web.Http" publicKeyToken="31bf3856ad364e35" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-5.2.9.0" newVersion="5.2.9.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Net.Http.Formatting" publicKeyToken="31bf3856ad364e35" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-5.2.9.0" newVersion="5.2.9.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.AspNetCore.Http.Features" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-2.2.0.0" newVersion="2.2.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="Microsoft.Extensions.Primitives" publicKeyToken="adb9793829ddae60" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-7.0.0.0" newVersion="7.0.0.0"/>
+			</dependentAssembly>
+			<dependentAssembly>
+				<assemblyIdentity name="System.Diagnostics.DiagnosticSource" publicKeyToken="cc7b13ffcd2ddd51" culture="neutral"/>
+				<bindingRedirect oldVersion="0.0.0.0-4.0.0.0" newVersion="4.0.0.0"/>
+			</dependentAssembly>
+		</assemblyBinding>
+	</runtime>
+	<system.data>
+		<DbProviderFactories>
+			<remove invariant="MySql.Data.MySqlClient"/>
+			<add name="MySQL Data Provider" invariant="MySql.Data.MySqlClient" description=".Net Framework Data Provider for MySQL"
+				type="MySql.Data.MySqlClient.MySqlClientFactory, MySql.Data, Version=6.9.9.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d"/>
+		</DbProviderFactories>
+	</system.data>
+	<entityFramework>
+		<defaultConnectionFactory type="System.Data.Entity.Infrastructure.LocalDbConnectionFactory, EntityFramework">
+			<parameters>
+				<parameter value="mssqllocaldb"/>
+			</parameters>
+		</defaultConnectionFactory>
+		<providers>
+			<provider invariantName="System.Data.SqlClient" type="System.Data.Entity.SqlServer.SqlProviderServices, EntityFramework.SqlServer"/>
+		</providers>
+	</entityFramework>
+	<system.codedom>
+		<compilers>
+			<compiler language="c#;cs;csharp" extension=".cs"
+				type="Microsoft.CSharp.CSharpCodeProvider, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" warningLevel="4"
+				compilerOptions="/langversion:default /nowarn:1659;1699;1701">
+				<providerOption name="CompilerVersion" value="v4.0"/>
+			</compiler>
+			<compiler language="vb;vbs;visualbasic;vbscript" extension=".vb"
+				type="Microsoft.CodeDom.Providers.DotNetCompilerPlatform.VBCodeProvider, Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35"
+				warningLevel="4" compilerOptions="/langversion:default /nowarn:41008 /define:_MYTYPE=\&quot;Web\&quot; /optionInfer+"/>
+		</compilers>
+	</system.codedom>
+</configuration>
+<!--ProjectGuid: D14F9E3F-7CB2-427B-A8A2-E83D1A4B1F80-->
